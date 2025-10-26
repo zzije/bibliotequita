@@ -1,0 +1,19 @@
+/* Estilo para el select de materiales */
+select.form-control[size] {
+    height: auto;
+    min-height: 38px;
+    max-height: 200px;
+}
+
+/* Estilo para las opciones */
+select.form-control option {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Mejorar la visualización en móviles */
+@media (max-width: 768px) {
+    select.form-control[size] {
+        max-height: 150px;
+    }
+}
